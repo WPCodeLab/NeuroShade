@@ -1,0 +1,81 @@
+{
+  "name": "neuroshade-theme",
+  "displayName": "NeuroShade",
+  "description": "A futuristic VS Code theme crafted for developers who love deep focus, modern aesthetics, and AI-inspired interfaces.",
+  "version": "1.0.0",
+  "publisher": "wpcodelab",
+  "author": {
+    "name": "Md Raihan Hasan",
+    "url": "https://ryn.bd"
+  },
+  "license": "MIT",
+  "icon": "icons/neuroshade-mark.png",
+  "pricing": "Free",
+  "homepage": "https://ryn.bd",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WPCodeLab/NeuroShade.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WPCodeLab/NeuroShade/issues"
+  },
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "scripts": {
+    "package:vsix": "npx @vscode/vsce package --allow-missing-repository",
+    "publish:vsce": "npx @vscode/vsce publish"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "dark-theme",
+    "neon",
+    "cyberpunk",
+    "ai",
+    "futuristic",
+    "developer",
+    "oled",
+    "minimal",
+    "devops",
+    "terminal"
+  ],
+  "galleryBanner": {
+    "color": "#0A0F1C",
+    "theme": "dark"
+  },
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "NeuroShade Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/NeuroShade Dark-color-theme.json"
+      },
+      {
+        "label": "NeuroShade OLED",
+        "uiTheme": "vs-dark",
+        "path": "./themes/NeuroShade OLED-color-theme.json"
+      },
+      {
+        "label": "NeuroShade Soft",
+        "uiTheme": "vs-dark",
+        "path": "./themes/NeuroShade Soft-color-theme.json"
+      },
+      {
+        "label": "NeuroShade Neon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/NeuroShade Neon-color-theme.json"
+      },
+      {
+        "label": "NeuroShade Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/NeuroShade Midnight-color-theme.json"
+      }
+    ]
+  }
+}

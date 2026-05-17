@@ -1,0 +1,8 @@
+.vscode/**
+screenshots/**
+.npm-cache/**
+*.vsix
+.git/**
+.github/**
+.gitignore
+.vscodeignore
